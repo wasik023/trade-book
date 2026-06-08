@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database files
+*.db
+db/*.db
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Build and distribution files
+build/
+dist/
+*.spec
+
+# Zips/large archives
+*.zip
+*.rar
+
+# IDEs and editors
+.vscode/
+.idea/
